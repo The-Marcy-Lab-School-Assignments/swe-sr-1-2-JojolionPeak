@@ -37,7 +37,7 @@ const usersArray = [
   }
 ]
 
-const usersObject = [
+const usersObject = {
   Spongebob: {
     id: 214,
     username: 'Spongebob',
@@ -53,11 +53,11 @@ const usersObject = [
     username: 'Patrick',
     password: 'whoareyoupeople???'
   }
-]
+}
 ```
 
 Compare and contrast these two options. Which would _you_ choose and why? What are the tradeoffs of each container? Consider how the container you choose makes it easy / difficult to find a user, to iterate through the users, etc...
 
 ### Response
 
-Add your response here...
+Personally, I would choose the **array of objects** because I think it'd be easier to go through each individual value in the array rather than access each **key: value** pair in the object. With an array, you can choose which element to look at based off of each element's index number, but in an object, *there are no indexes*, and the only way of getting the data from an object is by using its keys. In the array of objects, all you would need to do is call the array, and use **box notation** for the index of whichever user you want to access.
